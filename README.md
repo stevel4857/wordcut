@@ -1,8 +1,12 @@
 # WordCut Video Editor
 
+**Free to use.** No cost, no account, no subscription.
+
 Edit video by editing text. WordCut transcribes speech with Whisper, lets you click words to remove them, and exports a new MP4 with those sections cut out.
 
 Built with Python, pywebview, FFmpeg, and faster-whisper.
+
+Licensed under the [MIT License](LICENSE) — use, modify, and share freely.
 
 ## What it does
 
@@ -233,4 +237,13 @@ Check logs at:
 
 ## License
 
-Add your chosen license before public distribution.
+WordCut is **free and open source** under the [MIT License](LICENSE).
+
+You may:
+
+- Use it for personal or commercial projects
+- Share the app with others
+- Modify the source code
+- Build and redistribute your own version
+
+No payment required. Attribution is appreciated but not required beyond keeping the license notice in source distributions.
