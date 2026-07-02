@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+venv/
+.venv/
+
+# Build output
+build/
+dist/
+*.spec
+
+# Bundled at build time (too large for Git)
+resources/ffmpeg/
+resources/whisper-models/
+resources/*.zip
+
+# Runtime data
+downloads/
+debug.log
+.work/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Test artifacts
+*.wav

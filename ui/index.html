@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WordCut Video Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WordCut Video Editor</h1>
+    <p>Click words to remove them from the video. Export stitches the rest back together.</p>
+  </header>
+
+  <section class="panel source-panel">
+    <h2>1. Load a video</h2>
+    <div class="row">
+      <button id="pick-file-btn" type="button">Choose MP4 file</button>
+      <span id="selected-file" class="muted">No file selected</span>
+    </div>
+    <p id="estimate-line" class="estimate-line hidden"></p>
+    <div class="row">
+      <input id="youtube-url" type="url" placeholder="Or paste a YouTube URL">
+      <button id="load-youtube-btn" type="button">Load YouTube</button>
+    </div>
+    <div class="row">
+      <button id="transcribe-btn" type="button" class="primary" disabled title="Choose a file first">Transcribe video</button>
+      <button id="cancel-btn" type="button" class="danger" disabled>Cancel</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="row space-between">
+      <h2>2. Edit transcript</h2>
+      <button id="restore-btn" type="button" disabled>Restore all words</button>
+    </div>
+    <p class="hint">Removed words are highlighted in red. Click again to undo.</p>
+    <div id="transcript" class="transcript empty">Transcript will appear here after transcription.</div>
+  </section>
+
+  <section class="panel">
+    <h2>3. Export</h2>
+    <button id="export-btn" type="button" class="primary" disabled>Export edited MP4</button>
+    <div id="status-row" class="status-row">
+      <span id="spinner" class="spinner hidden" aria-hidden="true"></span>
+      <p id="status" class="status">Ready.</p>
+    </div>
+    <p id="status-detail" class="status-detail hidden">Working...</p>
+  </section>
+
+  <div id="busy-overlay" class="busy-overlay hidden" aria-live="polite">
+    <div class="busy-card">
+      <span class="spinner spinner-large" aria-hidden="true"></span>
+      <p id="overlay-status" class="overlay-status">Working...</p>
+      <p id="overlay-estimate" class="overlay-hint">Estimating time...</p>
+      <button id="overlay-cancel-btn" type="button" class="danger overlay-cancel">Cancel</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

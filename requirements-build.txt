@@ -1,0 +1,4 @@
+pyinstaller>=6.0
+pywebview
+faster-whisper
+yt-dlp
